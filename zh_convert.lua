@@ -3,9 +3,11 @@ local msg = require 'mp.msg'
 
 -- ================= 配置區 =================
 local options = {
+    -- Simplified（簡體化）、Traditional（繁體化）、China（中國化）、Hongkong（香港化）、Taiwan（台灣化）、Pinyin（拼音化）、Bopomofo（注音化）、Mars（火星文）、WikiSimplified（維基簡體）、WikiTraditional（維基繁體）
     converter = "Taiwan", 
-    api_url = "https://api.zhconvert.org/convert",
+    -- 抓字幕檔案關鍵字去做轉換
     sc_keywords = { "sc", "chs", "simplified", "hans", "gb" },
+    api_url = "https://api.zhconvert.org/convert",
 }
 
 -- ================= 工具函式 =================
